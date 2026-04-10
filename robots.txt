@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vuzz-local.github.io/safe-n-soft-carpet-c-10e42/sitemap.xml
